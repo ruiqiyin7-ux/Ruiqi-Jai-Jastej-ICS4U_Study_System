@@ -16,7 +16,7 @@ public class Question {
 
     //Attributes of a Question: 
     private String question;
-    private ArrayList<String> choices;
+    private ArrayList<String> choices; //4-5 multiple choice answers.
     private String userAnswer;
     private String correctAnswer;
     
@@ -34,6 +34,7 @@ public class Question {
     }
     
     /**
+     * Accessor method to get the question.
      * 
      * @return the question
      */
@@ -42,6 +43,7 @@ public class Question {
     }
     
     /**
+     * Accessor method to get the choices.
      * 
      * @return the choices
      */
@@ -50,6 +52,7 @@ public class Question {
     }
     
     /**
+     * Accessor method to get the user's answer.
      * 
      * @return the user's answer
      */
@@ -58,6 +61,7 @@ public class Question {
     }
     
     /**
+     * Accessor method to get the correct answer.
      * 
      * @return the correct answer
      */
@@ -66,7 +70,7 @@ public class Question {
     }
     
     /**
-     * 
+     * Mutator method to set the user's choices.
      * 
      */
     public void setUserAnswer() {
