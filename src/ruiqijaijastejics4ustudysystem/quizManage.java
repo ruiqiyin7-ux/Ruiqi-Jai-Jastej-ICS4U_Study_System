@@ -6,6 +6,8 @@ Handles logic like random questions, running quizzes, getting incorrect answers,
  */
 package ruiqijaijastejics4ustudysystem;
 
+import java.util.ArrayList;
+
 
 public class quizManage {
     private ArrayList<Question> questions;
@@ -13,7 +15,8 @@ public class quizManage {
     private ArrayList<Question> incorrectQuestions;
     private int score;
 
-    public quizManage() {
+    public quizManage(ArrayList<Question> questions) {
+        this.questions = questions;
         
     }
 
@@ -21,5 +24,13 @@ public class quizManage {
     
     }
     
+    public ArrayList<Question> getIncorrectQuestions() {
+        
+        
+    }
+    
+    public int calculateScore() {
+        
+    }
+    
 }
-
