@@ -79,9 +79,10 @@ public class Question {
 
     /**
      * Mutator method to set the user's choices.
-     *
+     * 
+     * @param answer - the user's answer.
      */
-    public void setUserAnswer() {
-
+    public void setUserAnswer(String answer) {
+        this.userAnswer = answer;
     }
 }
