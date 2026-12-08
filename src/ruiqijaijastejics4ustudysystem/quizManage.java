@@ -16,5 +16,10 @@ public class quizManage {
     public quizManage() {
         
     }
+
+    public void randomizeQuestions() {
+    
+    }
     
 }
+
