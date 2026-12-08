@@ -11,7 +11,7 @@ public class RuiqiJaiJastejICS4UStudySystem {
 
     public static void main(String[] args) {
         //create quiz object
-        //load questions into quiz objects variable 
+        //load questions into quiz objects variable
     }
     
 }
