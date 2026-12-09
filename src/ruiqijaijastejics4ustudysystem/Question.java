@@ -13,10 +13,10 @@ import java.util.ArrayList;
 
 public class Question {
     //Attributes of a Question: 
-    private String question;
+    private String question; //Stores the question
     private ArrayList<String> choices; //4-5 multiple choice answers.
-    private String userAnswer;
-    private String correctAnswer;
+    private String userAnswer; //Store the user's answer
+    private String correctAnswer; //Store the correct answer
     
     /**
      * Constructor to create a question.
