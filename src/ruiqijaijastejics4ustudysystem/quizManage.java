@@ -9,7 +9,7 @@ package ruiqijaijastejics4ustudysystem;
 import java.util.ArrayList; //import for array list
 import java.util.Random; //import for random index
 
-public class quizManage {
+public class QuizManage {
 
     private ArrayList<Question> questions;
     //used to figure out what notes to dispaly to help them before attempting the quiz another time
@@ -21,7 +21,7 @@ public class quizManage {
  * //constructor chain
  * @param questions 
  */
-    public quizManage(ArrayList<Question> questions) { //constructor needs questions to manage
+    public QuizManage(ArrayList<Question> questions) { //constructor needs questions to manage
         this.questions = questions; // declares questions
         this.incorrectQuestions = new ArrayList<Question>(); // declares incorrect questions as array list
         this.score = 10; // sets score to question size
