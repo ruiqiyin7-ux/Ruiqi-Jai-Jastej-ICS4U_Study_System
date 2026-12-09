@@ -44,14 +44,14 @@ public class Question {
     /**
      * Accessor method to get the choices, formatted as: A) B) C) D) E)
      *
-     * @return the choices
+     * @return the formatted choices
      */
     public String getChoices() {
         
         //Format the list of choices.
         String formattedChoices = "";
         
-        //For each choice, assign it with a capital letter starting from A.
+        //For each choice, assign a capital letter starting from A.
         for (int i = 0; i < choices.size(); i++) {
             formattedChoices += (char)('A' + i) + ") " + choices.get(i) + "\n";
         }
