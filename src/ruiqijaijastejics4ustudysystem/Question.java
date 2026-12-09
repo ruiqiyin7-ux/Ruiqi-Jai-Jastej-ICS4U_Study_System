@@ -7,18 +7,17 @@
  * -User's answer
  * -Correct answer
  */
-package ruiqijaijastejics4ustudysystem;
+package sahniprogrammanagementproject;
 
 import java.util.ArrayList;
 
 public class Question {
-
     //Attributes of a Question: 
     private String question;
     private ArrayList<String> choices; //4-5 multiple choice answers.
     private String userAnswer;
     private String correctAnswer;
-
+    
     /**
      * Constructor to create a question.
      *
@@ -31,7 +30,7 @@ public class Question {
         this.choices = choices;
         this.correctAnswer = correctAnswer;
     }
-
+    
     /**
      * Accessor method to get the question.
      *
@@ -44,14 +43,14 @@ public class Question {
     /**
      * Accessor method to get the choices, formatted as: A) B) C) D) E)
      *
-     * @return the formatted choices
+     * @return the choices
      */
     public String getChoices() {
         
         //Format the list of choices.
         String formattedChoices = "";
         
-        //For each choice, assign a capital letter starting from A.
+        //For each choice, assign it with a capital letter starting from A.
         for (int i = 0; i < choices.size(); i++) {
             formattedChoices += (char)('A' + i) + ") " + choices.get(i) + "\n";
         }
@@ -86,3 +85,4 @@ public class Question {
         this.userAnswer = answer;
     }
 }
+
