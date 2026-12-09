@@ -1,0 +1,50 @@
+Which of the following is a combination of software (and sometimes hardware) that provides a solution for a problem involves:
+A)
+B)
+C)
+D)
+Which of the following is a question to measure success?
+A)
+B)
+C)
+D)
+What is the name of the process for software development?
+A)
+B)
+C)
+D)
+Who developed the Waterfall Model?
+A)
+B)
+C)
+D)
+Which of the following best represents the stages of the waterfall model?
+A)
+B)
+C)
+D)
+Which of the following best represents the spread of costs when developing software?
+A)
+B)
+C)
+D)
+Which of the following is not an example of a Project Management Tool?
+A)
+B)
+C)
+D)
+What best describes the use of a Gantt Chart?
+A)
+B)
+C)
+D)
+What does UML stand for?
+A)
+B)
+C)
+D)
+Which of the following is most important when dividing work among a group?
+A)
+B)
+C)
+D)
