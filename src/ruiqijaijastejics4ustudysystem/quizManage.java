@@ -4,12 +4,12 @@ Mr. Cutten
 Tuesday, December 12, 2026
 Handles logic like random questions, running quizzes, getting incorrect answers, calculating scores
  */
-package sahniprogrammanagementproject;
+package ruiqijaijastejics4ustudysystem;
 
 import java.util.ArrayList; //import for array list
 import java.util.Random; //import for random index
 
-public class QuizManage {
+public class quizManage {
     
     private ArrayList<Question> questions;
     //used to figure out what notes to dispaly to help them before attempting the quiz another time
@@ -23,7 +23,7 @@ public class QuizManage {
      * //constructor chain
      * @param questions 
      */
-    public QuizManage(ArrayList<Question> questions) { //constructor needs questions to manage
+    public quizManage(ArrayList<Question> questions) { //constructor needs questions to manage
         this.questions = questions; // declares questions
         this.incorrectQuestions = new ArrayList<Question>(); // declares incorrect questions as array list
         this.score = 10; // sets score to question size
