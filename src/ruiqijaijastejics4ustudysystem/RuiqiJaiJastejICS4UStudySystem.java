@@ -3,7 +3,7 @@ Jastej Sahni, Ruiqi Yin, Jai Chowdhury
 Mr. Cutten
 
  */
-package sahniprogrammanagementproject;
+package ruiqijaijastejics4ustudysystem;
 
 import javax.swing.JOptionPane;
 import java.util.ArrayList;
@@ -11,7 +11,7 @@ import java.util.Scanner;
 import java.io.File;
 import java.io.FileNotFoundException;
 
-public class SahniProgramManagementProject {
+public class RuiqiJaiJastejICS4UStudySystem {
 
     public static void main(String[] args) {
         try {
