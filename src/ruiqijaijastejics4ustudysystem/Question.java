@@ -7,7 +7,7 @@
  * -User's answer
  * -Correct answer
  */
-package sahniprogrammanagementproject;
+package ruiqijaijastejics4ustudysystem;
 
 import java.util.ArrayList;
 
@@ -85,4 +85,3 @@ public class Question {
         this.userAnswer = answer;
     }
 }
-
