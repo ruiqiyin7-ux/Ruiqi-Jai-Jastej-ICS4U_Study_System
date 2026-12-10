@@ -48,11 +48,19 @@ public class RuiqiJaiJastejICS4UStudySystem {
             }//fully loaded questions, choices and correctA file :)
             
             //Instantiate questions and load into quiz objects arrayList of questions
+            int counter;
             Question q; //for instantiating questions to put in quiz objects arraylist of question objects
             //10 questions to be instantiated:
             for (int i = 0; i < questionString.size(); i++) {
+                ArrayList<String> questionChoices = new ArrayList();
+                for (int j = 0; j < 4, j++) {
+                    questionChoices.add(choices.get(counter));
+                    counter++
                 
             }
+
+            q = new Question(questionString.get(i), questionChoices, correctA.get(i));
+            questions.add(q);
             //------------------------------------------------------------------------------------------------------------------
             //instantiate question
             //q = new Question(questionString, choices, correctA.get(i));
