@@ -13,10 +13,10 @@ import java.util.ArrayList;
 
 public class Question {
     //Attributes of a Question: 
-    private String question;
+    private String question; //Stores the question
     private ArrayList<String> choices; //4-5 multiple choice answers.
-    private String userAnswer;
-    private String correctAnswer;
+    private String userAnswer; //Store the user's answer
+    private String correctAnswer; //Store the correct answer
     
     /**
      * Constructor to create a question.
@@ -45,18 +45,20 @@ public class Question {
      *
      * @return the choices
      */
-    public String getChoices() {
+    public ArrayList<String> getChoices() {
         
         //Format the list of choices.
         String formattedChoices = "";
         
         //For each choice, assign it with a capital letter starting from A.
+        /*
         for (int i = 0; i < choices.size(); i++) {
-            formattedChoices += choices.get(i) + "\n";
+            formattedChoices += (char)('A' + i) + ") " + choices.get(i) + "\n";
         }
-        
-        return formattedChoices;
+        */
+        return choices;
     }
+        
 
     /**
      * Accessor method to get the user's answer.
