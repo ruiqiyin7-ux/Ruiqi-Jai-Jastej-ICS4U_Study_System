@@ -3,48 +3,58 @@ A) Source Code Repository
 B) Software System
 C) Operating System Kernel
 D) Compiler Directive
+B
 Which of the following is a question to measure success?
 A) How many lines of code were added, deleted, or changed?
 B) How many different coding languages or frameworks were implemented?
 C) Did the project stay within budget, meet deadlines, and satisfy user requirements?
 D) What is the physical weight of the server racks used?
+C
 What is the name of the process for software development?
 A) Software Development Life Cycle (SDLC)
 B) Continuous Integration and Deployment (CI/CD)
 C) Software Configuration Management (SCM)
 D) Quality Assurance Testing Cycle (QATC)
+A
 Who developed the Waterfall Model?
 A) Alan Turing
 B) Grace Hopper
 C) Winston Royce
 D) John von Neumann
+C
 Which of the following best represents the stages of the waterfall model?
 A) Design->Analysis->Implementation->Maintenance->Integration
 B) Analysis->Implementation->Design->Integration->Maintenance
 C) Analysis->Design->Implementation->Integration->Maintenance
 D) Implementation->Integration->Analysis->Design->Maintenance
+C
 Which of the following best represents the spread of costs when developing software?
 A) Almost all costs occur during initial planning, with minimal cost after coding begins.
 B) Costs are spread equally among every phase of development.
 C) Developing costs only occur during the coding phase, while testing and maintenance are free.
 D) Costs are not spread equally among phases, with later phases like testing and maintenance typically costing the most.
+D
 Which of the following is not an example of a Project Management Tool?
 A) Gantt Chart
 B) Weekly Progress Report
 C) Integrated Development Environment (IDE)
 D) Team Communicaition Software (e.g. Microsoft Teams, Slack)
+C
 What best describes the use of a Gantt Chart?
 A) Mapping out the structure of classes, attributes, and relationships in code.
 B) Visually tracking task schedules, durations, and dependencies over a timeline.
 C) Illustrating the step-by-step logic and decision branches of an algorithm.
 D) Tracking real-time system performance, such as CPU and memory usage.
+B
 What does UML stand for?
 A) Unified Modeling Language
 B) Universal Markup Language
 C) Unified Management Logic
 D) Universal Machine Logic
+A
 Which of the following is most important when dividing work among a group?
 A) Making sure that every team member has the same number of lines of code or tasks.
 B) Matching tasks to individual team members’ skills while ensuring clear interfaces and communication between modules.
 C) Allowing every team member to work individually without communicating until the final deadline.
 D) Starting to write code immediately before checking in and agreeing on roles.
+B
