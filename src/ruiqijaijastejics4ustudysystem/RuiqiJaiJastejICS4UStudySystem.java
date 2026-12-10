@@ -15,35 +15,54 @@ public class RuiqiJaiJastejICS4UStudySystem {
 
     public static void main(String[] args) {
         try {
+            //create files and scanners
             File fQ = new File("src/sahniprogrammanagementproject/questions.txt"); //file with questions
-            //File fN = new File("src/sahniprogrammanagementproject/"); //file with notes
+            File fN = new File("src/sahniprogrammanagementproject/notes.txt"); //file with notes
             Scanner sQ = new Scanner(fQ); //scanner that reads file with questions
-            //Scanner sN = new Scanner(fN); //scanner that reads file with notes
+            Scanner sN = new Scanner(fN); //scanner that reads file with notes
             
-            ArrayList<String> correctQ = new ArrayList();
-            ArrayList<String> incorrectQ = new ArrayList();
-            ArrayList<String> questions = new ArrayList(); //array list with all the questions
-            ArrayList<String> notes = new ArrayList(); //array list with all the notes
+            //create array lists for questions, choices for questions, correct choices/answers to question, notes, questions that were incorrect
+            ArrayList<String> questionString = new ArrayList();
+            String correctAnswer;
+            ArrayList<String> choices = new ArrayList(); //choices for the questions (a, b, c, d)
+            ArrayList<String> correctA = new ArrayList(); //correct answers of questions (a, b, c, d)
+            ArrayList<String> notes = new ArrayList(); //array list with all the notes for each question
+            ArrayList<String> incorrectQ = new ArrayList(); //which questions were answered incorrectly
+            /*
+            if (!choices.get(i).equals(correctQ.get(i))) {
+                incorrectQ.add(questions.get(i));
+            }
+            */
+            ArrayList<Question> questions = new ArrayList(); //for quizManage object
+            QuizManage quiz = new QuizManage(questions);
             
-            ArrayList<String> choices = new ArrayList();
-            //Reading file and putting into array lists
-            for (int i = 0; i < 10; i++) { //reading questions and putting in array list
-                questions.add(sQ.nextLine());
+            
+            
+            //Reading the questions file and load questions, choices and correctA array lists
+            for (int i = 0; i < 10; i++) {
+                questionString.add(sQ.nextLine());
                 for (int j = 0; j < 4; j++) {
                     choices.add(sQ.nextLine());
                 }
-                
+                correctA.add(sQ.nextLine());
+            }//fully loaded questions, choices and correctA file :)
+            
+            //Instantiate questions and load into quiz objects arrayList of questions
+            Question q; //for instantiating questions to put in quiz objects arraylist of question objects
+            //10 questions to be instantiated:
+            for (int i = 0; i < questionString.size(); i++) {
                 
             }
+            //------------------------------------------------------------------------------------------------------------------
+            //instantiate question
+            //q = new Question(questionString, choices, correctA.get(i));
+            //add question to quizManage object arrayList of questions
+
             /*
             System.out.println(questions);
             System.out.println(choices);
             */
             
-            for (int i = 0; i < questions.size(); i++) {
-                
-                
-            }
             /*
             for (int i = 0; i < 10; i++) { //reading notes and putting in array list
                 notes.add(sN.nextLine());
@@ -57,7 +76,7 @@ public class RuiqiJaiJastejICS4UStudySystem {
                 //that way we can still keep track of notes to output if needed mabye
                 
                 //load notes and questions
-                outputQuestion(questions);
+                //outputQuestion(questionString);
                 
                 
                 keepQuizzing = false; //no longer wants to quiz themselves
