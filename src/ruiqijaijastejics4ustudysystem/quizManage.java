@@ -17,18 +17,19 @@ public class quizManage {
     //used to store the incorrect questions the user inputs
     private int score;
     // holds the users score
-    
-    
+
     /**
      * //constructor chain
-     * @param questions 
+     *
+     * @param questions
      */
-    public QuizManage(ArrayList<Question> questions) { //constructor needs questions to manage
+    public quizManage(ArrayList<Question> questions) { //constructor needs questions to manage
         this.questions = questions; // declares questions
         this.incorrectQuestions = new ArrayList<Question>(); // declares incorrect questions as array list
-        this.score = 10; // sets score to question size
+        this.score = questions.size(); // sets score to question size
 
     }
+
     /**
      * puts questions in a random order
      */
@@ -42,23 +43,31 @@ public class quizManage {
             questions.set(index2, temp); // replaces index 2 with the temp var
         }
     }
-    
+
     /**
      * get incorrect questions from input
+     *
      * @return - list of incorrect questions
      */
+    /**
+     * Gets all questions that the user answered incorrectly creates a new
+     * ArrayList to store incorrect questions each time the method is called
+     * preventing duplicates
+     *
+     * @return
+     */
     public ArrayList<Question> getIncorrectQuestions() {
-        for (int i = 0; i < questions.size(); i++) { // scans through question rry
-            Question q = questions.get(i); // create question object that gets the current question
-            if (!q.getUserAnswer().equals(q.getCorrectAnswer())) {
-                incorrectQuestions.add(q); // wrong question put in list of correct ones
-
+        incorrectQuestions = new ArrayList<Question>(); // creates a new empty ArrayList to prevent duplicate entries
+        for (int i = 0; i < questions.size(); i++) { // loops through every question in the ArrayList
+            Question q = questions.get(i); // gets the current question object
+            if (q.getUserAnswer() == null || !q.getUserAnswer().equalsIgnoreCase(q.getCorrectAnswer())) {
+                incorrectQuestions.add(q); // adds incorrectly answered question to the ArrayList
             }
-
         }
-        return incorrectQuestions; //return to list for usability
+
+        return incorrectQuestions; // returns the ArrayList containing all incorrectly answered questions
     }
-    
+
     //- JASTEJ
     public ArrayList<Question> getQuestions() {
         for (int i = 0; i < questions.size(); i++) { // scans through question rry
@@ -71,18 +80,19 @@ public class quizManage {
         }
         return incorrectQuestions; //return to list for usability
     }
-    
+
     /**
      * calculate score for out of 10
+     *
      * @param type
-     * @return 
+     * @return
      */
     public int calculateScore(int type) {
         getIncorrectQuestions(); // makes sure list is current
-        int correct = score - incorrectQuestions.size();
+        int correct = questions.size() - incorrectQuestions.size();
         if (type == 1) { // type represents which type of calculation is done
             return correct; //score out of 10
-        } else { 
+        } else {
             return (int) ((correct / (double) score) * 100); // get percentage
 
         }
